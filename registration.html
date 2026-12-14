@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | CampusVibe</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">CampusVibe</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="registration.html" class="register-btn">Register Now</a>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h1>Event Registration</h1>
+        <p>Reserve your spot for CampusVibe 2026 competitions and shows.</p>
+    </section>
+
+    <section class="form-section">
+        <form id="registrationForm" class="portal-form">
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">College Email</label>
+                <input type="email" id="email" placeholder="you@college.edu" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="10-digit mobile number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="department">Department &amp; Year</label>
+                <input type="text" id="department" placeholder="e.g., CSE - 2nd Year" required>
+            </div>
+
+            <div class="form-group">
+                <label for="eventSelect">Select Event</label>
+                <select id="eventSelect" required>
+                    <option value="">-- Choose an Event --</option>
+                    <option value="Dance Competition">Dance Competition</option>
+                    <option value="Code Challenge">Code Challenge</option>
+                    <option value="Music Night">Music Night</option>
+                    <option value="Robo Race">Robo Race</option>
+                    <option value="Box Cricket">Box Cricket</option>
+                    <option value="E-Sports Arena">E-Sports Arena</option>
+                </select>
+            </div>
+
+            <button type="submit" class="submit-btn">Complete Registration</button>
+            <div id="formMessage" class="form-message"></div>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 CampusVibe. All Rights Reserved.</p>
+        <p>Made with passion for college celebrations.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

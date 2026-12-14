@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | CampusVibe</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">CampusVibe</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="registration.html" class="register-btn">Register Now</a>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h1>Contact Us</h1>
+        <p>Have questions about events, rules, or registrations? Reach out to our team.</p>
+    </section>
+
+    <section class="contact-section">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2>Organizing Committee</h2>
+                <div class="info-card">
+                    <h3>Student Coordinator</h3>
+                    <p><strong>Aarav Sharma</strong></p>
+                    <p>Phone: +91 98765 43210</p>
+                    <p>Email: aarav.fest@college.edu</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Technical Head</h3>
+                    <p><strong>Priya Verma</strong></p>
+                    <p>Phone: +91 98765 43211</p>
+                    <p>Email: priya.tech@college.edu</p>
+                </div>
+
+                <div class="info-card">
+                    <h3>Campus Venue</h3>
+                    <p>Main Auditorium &amp; Student Activity Center</p>
+                    <p>Helpdesk Hours: 9:00 AM – 5:00 PM</p>
+                </div>
+            </div>
+
+            <form id="contactForm" class="portal-form">
+                <h2>Send a Query</h2>
+                <div class="form-group">
+                    <label for="contactName">Your Name</label>
+                    <input type="text" id="contactName" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">Your Email</label>
+                    <input type="email" id="contactEmail" placeholder="you@college.edu" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactMessage">Message</label>
+                    <textarea id="contactMessage" rows="5" placeholder="Write your question here..." required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+                <div id="contactFormMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 CampusVibe. All Rights Reserved.</p>
+        <p>Made with passion for college celebrations.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
